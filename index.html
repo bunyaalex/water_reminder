@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Water Reminder</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>💧 Пей воду</h1>
+<p>Нажми старт и держи приложение открытым</p>
+
+<button onclick="startReminder()">Старт</button>
+
+<script>
+function startReminder() {
+  alert("Запущено!");
+
+  setInterval(() => {
+    alert("Пей воду 💧");
+  }, 60 * 60 * 1000); // 1 час
+}
+</script>
+
+</body>
+</html>
